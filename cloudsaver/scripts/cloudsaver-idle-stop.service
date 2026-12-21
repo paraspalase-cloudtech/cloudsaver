@@ -1,0 +1,8 @@
+[Unit]
+Description=CloudSaver idle stop
+After=network.target
+[Service]
+ExecStart=/usr/local/bin/cloudsaver-idle-stop.sh
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target
